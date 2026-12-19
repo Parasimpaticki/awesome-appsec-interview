@@ -59,6 +59,7 @@ Most AppSec interview loops include a mix of:
 - [OWASP Code Review Guide](https://owasp.org/www-project-code-review-guide/)
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+- [DiffDojo](https://diffdojo.com/) - Realistic pull requests with planted security and logic bugs, graded against a written rubric (one free PR per stack without signup; full library is paid)
 
 ### Common Interview Questions
 - Walk through this code and identify issues
